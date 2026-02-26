@@ -1,0 +1,29 @@
+# Core ML + training
+numpy
+pandas
+scipy
+scikit-learn
+
+# Deep learning
+torch
+torchvision
+timm
+transformers
+
+# Experiment tracking (optional but imported by trainer)
+wandb
+
+# Plotting / visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+Pillow
+termcolor
+tabulate
+
+# Notebook utilities (used by utilities/utils_funcs.py and the main notebook)
+nbformat
+nbconvert
+torchsummary

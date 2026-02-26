@@ -1,0 +1,28 @@
+# Ignore the ImportantNotes directory
+ImportantNotes/
+records/
+
+models/vision_signals.py
+
+utilities/tests/
+utilities/investigations/
+
+**/bash_scripts
+**/old_mains_for_documentation
+**/local_plots_best
+**/.mypy_cache
+**/mypy.ini
+# Ignore all .pt files
+*.pt
+
+*.out
+records/
+**/__pycache__/
+utilities/exp_counter.txt
+mains/outputs/
+helper_scripts/comparisons_outputs
+.vscode/settings.json
+*.swp
+
+
+
