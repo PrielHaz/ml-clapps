@@ -1,6 +1,6 @@
 # ML-CLAPPS: Multilabel Class-Prioritized Probabilistic Sampler
 
-Anonymous code release accompanying the paper:
+Code release accompanying the paper:
 
 - **ML-CLAPPS: A Probabilistic Framework for Imbalanced Multilabel Learning under Class Prioritization**
 
